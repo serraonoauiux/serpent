@@ -1,0 +1,41 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><title>SIERPE — The Art of the Serpent</title>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="stylesheet" href="css/style.css"></head><body>
+<nav aria-label="Sections"></nav><button id="mbtn" aria-label="Menu">MENU</button><div id="mm"></div><a id="top" class="mono br" href="#open">↑ TOP</a>
+
+<section id="open" aria-label="Opening">
+<button id="skip" class="mono">SKIP INTRO</button>
+<div class="stage" id="stage">
+<svg id="path" viewBox="0 0 1100 800" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><path class="b" d="M-50 560 C200 800 350 300 560 520 S900 700 1160 380"/><path d="M-50 560 C200 800 350 300 560 520 S900 700 1160 380"/></svg>
+<img class="coil" alt="Coiled serpent illustration" data-k="s_coil"><div class="sweep" data-mask="s_coil"></div>
+<img class="eye" style="left:42%;top:42%" alt="" data-k="s_eye2"><img class="eye" style="left:52%;top:42%" alt="" data-k="s_eye2">
+<img class="hd" id="hd" alt="" data-k="s_head">
+<h1 class="word">SIERPE</h1>
+<div class="tag"><p>THE ART OF THE SERPENT.</p><p class="mono">An experimental furniture collection.</p></div>
+<a id="enter" class="mono br" href="#collection">ENTER THE COLLECTION ↓</a></div></section>
+
+<section id="collection"><p class="mono br">01 — Collection</p><h2 id="ctitle">The Exhibition</h2><div class="line" id="cline"></div>
+<div class="filters" id="filters" role="group" aria-label="Filter"></div><div id="grid"></div></section>
+<div id="modal" role="dialog" aria-modal="true"><button id="mclose" class="mono" style="position:fixed;top:16px;left:16px;background:var(--ob);z-index:2">← BACK TO COLLECTION</button><div id="mbody"></div></div>
+
+<section id="studies"><p class="mono br">02 — Object Studies</p><h2>Forms of the Serpent</h2>
+<div class="sg"><div class="sl" id="sl"></div><div><div class="sv" id="sv"><div class="i"></div><svg viewBox="0 0 400 300" preserveAspectRatio="none"><path/></svg></div><p id="st" style="margin-top:18px;max-width:560px"></p><button id="sopen" class="mono">OPEN DRAWING</button></div></div></section>
+
+<section id="tech"><p class="mono br">03 — Technical Archive</p><h2>Orthographic Drawings</h2><p class="mono">All dimensions in mm · Scale 1:25 (as printed on the source sheet)</p><br>
+<div class="tg"><div class="tl" id="tl" role="listbox" aria-label="Objects"></div><div>
+<div class="board"><div class="ctl mono"><b id="tname" class="serif" style="font-size:26px;text-transform:none"></b><span id="tcat"></span>
+<span style="flex:1"></span><button data-m="tech" class="on">TECHNICAL VIEW</button><button data-m="coll">COLLECTION VIEW</button></div>
+<div class="vp"><div id="vd"></div><div id="vo" style="background-size:cover;background-position:center;opacity:0"></div></div>
+<div class="ctl mono"><button data-v="f" class="on">FULL</button><button data-v="u">PLAN / UPPER</button><button data-v="l">ELEVATION / LOWER</button><label>ZOOM <input type="range" id="zm" min="1" max="3" step=".1" value="1"></label></div>
+<div class="ctl mono" id="tdim" style="border-top:1px solid #0003"></div></div>
+<p class="mono" style="margin-top:28px">Split view — drag the divider · object ⟷ drawing</p><div class="cmp" id="cmp"><div class="r" id="cr"></div><div class="l" id="cl"></div><div class="hdl" id="hd2"></div></div></div></div></section>
+
+<section id="materials"><p class="mono br">04 — Materials</p><h2>Material Archive</h2><div class="mgrid" id="mg"></div><div class="mbig" id="mb"><div><h3 class="serif" id="mn" style="font-size:36px;font-weight:400"></h3><p id="md"></p><p class="mono br" id="mr" style="margin-top:10px"></p></div></div></section>
+
+<section id="code"><p class="mono br">05 — Serpent Code</p><h2>Anatomy → Furniture</h2><div class="cg" id="cg"></div></section>
+
+<section id="graphics"><p class="mono br">06 — Graphic Archive</p><h2>The Serpent Library</h2><p class="mono">Click to enlarge · drag the enlarged symbol · "Release" pins a copy to the page</p><br><div class="gg" id="gg"></div></section>
+<div id="lb"><button id="lbx" class="mono" style="position:absolute;top:16px;right:16px">CLOSE</button><button id="lbp" class="mono" style="position:absolute;bottom:20px">RELEASE</button><div></div></div>
+
+<section id="end"><img class="sn" alt="" data-k="s_snake"><div style="position:relative"><h2 style="font-size:clamp(70px,16vw,220px);letter-spacing:.08em">SIERPE</h2><p class="serif br" style="font-size:24px;font-style:italic">THE ART OF THE SERPENT.</p></div><p class="mono" style="position:absolute;bottom:30px;font-size:10px;opacity:.6">DESIGNED BY VANESSA DLIMA</p></section>
+<script src="js/main.js"></script></body></html>
